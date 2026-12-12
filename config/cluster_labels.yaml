@@ -1,0 +1,35 @@
+# Archetype cluster labels mapped by (model_version, position, cluster_label)
+clusters:
+  clust_kmeans_v1.0:
+    CB:
+      0: Aerial Stopper Centre-Back
+      1: Ball-Playing Centre-Back
+      2: Front-Foot Aggressive Stopper
+    FB:
+      0: Attacking Overlapping Wing-Back
+      1: Defensive Duel Full-Back
+      2: Inverted / Build-Up Full-Back
+      3: Stay-At-Home Full-Back
+    DM:
+      0: Destroyer / Ball-Winner
+      1: Deep-Lying Playmaker
+      2: Balanced Holding Midfielder
+      3: Physical Aerial Anchor
+    CM:
+      0: Creative Tempo Midfielder
+      1: Low-Volume Utility CM
+      2: Box-to-Box Ball-Winner
+    AM:
+      0: Connector Playmaker (npxg)
+      1: Shadow Striker / Goal Threat
+      2: Final-Third Chance Creator
+      3: Utility Attacking Midfielder
+    W:
+      0: Inside Goal-Scoring Winger
+      1: Touchline Cross Provider
+      2: Conservative Support Winger
+      3: 1v1 Dribble Specialist
+    ST:
+      0: Aerial Target Forward
+      1: High-Volume Poacher
+      2: Link-Up Creator Forward

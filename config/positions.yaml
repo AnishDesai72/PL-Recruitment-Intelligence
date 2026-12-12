@@ -1,0 +1,39 @@
+canonical_positions:
+  - GK
+  - CB
+  - FB
+  - DM
+  - CM
+  - AM
+  - W
+  - ST
+
+position_groups:
+  GK:
+    group: GK
+    positions: [GK]
+  DEF:
+    group: DEF
+    positions: [CB, FB]
+  MID:
+    group: MID
+    positions: [DM, CM, AM]
+  FWD:
+    group: FWD
+    positions: [W, ST]
+
+transfermarkt_sub_positions:
+  "Goalkeeper": GK
+  "Centre-Back": CB
+  "Left-Back": FB
+  "Right-Back": FB
+  "Defensive Midfield": DM
+  "Central Midfield": CM
+  "Attacking Midfield": AM
+  "Left Midfield": W
+  "Right Midfield": W
+  "Left Winger": W
+  "Right Winger": W
+  "Second Striker": ST
+  "Centre-Forward": ST
+

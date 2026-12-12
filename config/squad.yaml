@@ -1,0 +1,40 @@
+squad:
+  ideal_depth:
+    GK: 2
+    CB: 4
+    FB: 4
+    DM: 2
+    CM: 3
+    AM: 2
+    W: 4
+    ST: 2
+  starter_slots:
+    GK: 1
+    CB: 2
+    FB: 2
+    DM: 1
+    CM: 2
+    AM: 1
+    W: 2
+    ST: 1
+  age_risk_threshold:
+    GK: 34
+    CB: 32
+    FB: 31
+    DM: 32
+    CM: 32
+    AM: 31
+    W: 30
+    ST: 32
+  depth_weights: [0.50, 0.30, 0.20]
+  depth_blend:
+    quantity: 0.4
+    quality: 0.6
+  need_weights:
+    weakness: 0.35
+    depth_risk: 0.25
+    age_risk: 0.15
+    performance_gap: 0.25
+  target_percentile: 75
+  membership_min_minutes: 0
+

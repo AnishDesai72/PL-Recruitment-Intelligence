@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "premier-league-recruitment-intelligence"
+version = "0.1.0"
+description = "Premier League Recruitment Intelligence Platform"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Recruitment Intelligence Team" }
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = [
+    "data/raw/top5/scripts",
+    "data/raw/transfermarkt",
+    ".venv",
+    "notebooks",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = ["E501"]
+
+[tool.black]
+line-length = 100
+target-version = ['py312']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v --strict-markers"

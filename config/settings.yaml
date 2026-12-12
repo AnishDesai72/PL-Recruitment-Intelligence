@@ -1,0 +1,23 @@
+settings:
+  as_of_date: "2025-06-01"
+  product_season: "2024-25"
+  validation_only_seasons: ["2025-26"]
+  currency: EUR
+  random_seed: 42
+
+tracked_leagues:
+  - "Premier League"
+  - "La Liga"
+  - "Bundesliga"
+  - "Serie A"
+  - "Ligue 1"
+
+client_league: "Premier League"
+
+scouting:
+  min_minutes: 450
+  default_top_n: 10
+  min_feature_coverage: 0.90
+  min_weight_coverage: 0.85
+  percentile_position_source: primary_position
+

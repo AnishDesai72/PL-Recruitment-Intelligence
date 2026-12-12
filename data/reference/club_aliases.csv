@@ -1,0 +1,343 @@
+source_system,raw_club_name,canonical_club_name,source_club_id_tm
+top5_merged,Alavés,Deportivo Alavés,1108
+top5_merged,Angers,Angers SCO,1420
+top5_merged,Arsenal,Arsenal FC,11
+top5_merged,Aston Villa,Aston Villa,405
+top5_merged,Atalanta,Atalanta BC,800
+top5_merged,Athletic Club,Athletic Bilbao,621
+top5_merged,Atlético Madrid,Atlético de Madrid,13
+top5_merged,Augsburg,FC Augsburg,167
+top5_merged,Auxerre,AJ Auxerre,290
+top5_merged,Barcelona,FC Barcelona,131
+top5_merged,Bayern Munich,Bayern Munich,27
+top5_merged,Bochum,VfL Bochum,80
+top5_merged,Bologna,Bologna Football Club 1909,1025
+top5_merged,Bournemouth,AFC Bournemouth,989
+top5_merged,Brentford,Brentford FC,1148
+top5_merged,Brest,Stade Brestois 29,3911
+top5_merged,Brighton,Brighton & Hove Albion,1237
+top5_merged,Burnley,Burnley FC,1132
+top5_merged,Cagliari,Cagliari Calcio,1390
+top5_merged,Celta Vigo,Celta de Vigo,940
+top5_merged,Chelsea,Chelsea FC,631
+top5_merged,Como,Como 1907,1047
+top5_merged,Cremonese,US Cremonese,2239
+top5_merged,Crystal Palace,Crystal Palace,873
+top5_merged,Dortmund,Borussia Dortmund,16
+top5_merged,Elche,Elche CF,1531
+top5_merged,Empoli,FC Empoli,749
+top5_merged,Espanyol,RCD Espanyol Barcelona,714
+top5_merged,Everton,Everton FC,29
+top5_merged,Fiorentina,ACF Fiorentina,430
+top5_merged,Frankfurt,Eintracht Frankfurt,24
+top5_merged,Freiburg,SC Freiburg,60
+top5_merged,Fulham,Fulham FC,931
+top5_merged,Genoa,Genoa CFC,252
+top5_merged,Getafe,Getafe CF,3709
+top5_merged,Girona,Girona FC,12321
+top5_merged,Gladbach,Borussia Mönchengladbach,18
+top5_merged,Hamburger SV,Hamburger SV,41
+top5_merged,Heidenheim,1. Fußballclub Heidenheim 1846,2036
+top5_merged,Hellas Verona,Hellas Verona,276
+top5_merged,Hoffenheim,TSG 1899 Hoffenheim,533
+top5_merged,Holstein Kiel,Holstein Kiel,269
+top5_merged,Inter,Inter Milan,46
+top5_merged,Ipswich Town,Ipswich Town,677
+top5_merged,Juventus,Juventus FC,506
+top5_merged,Köln,1.FC Köln,3
+top5_merged,Las Palmas,UD Las Palmas,472
+top5_merged,Lazio,Società Sportiva Lazio S.p.A.,398
+top5_merged,Le Havre,Le Havre AC,738
+top5_merged,Lecce,US Lecce,1005
+top5_merged,Leeds United,Leeds United,399
+top5_merged,Leganés,CD Leganés,1244
+top5_merged,Leicester City,Leicester City,1003
+top5_merged,Lens,RC Lens,826
+top5_merged,Levante,Levante UD,3368
+top5_merged,Leverkusen,Bayer 04 Leverkusen,15
+top5_merged,Lille,LOSC Lille,1082
+top5_merged,Liverpool,Liverpool FC,31
+top5_merged,Lorient,FC Lorient,1158
+top5_merged,Lyon,Olympique Lyon,1041
+top5_merged,Mainz 05,1.FSV Mainz 05,39
+top5_merged,Mallorca,RCD Mallorca,237
+top5_merged,Manchester City,Manchester City,281
+top5_merged,Manchester Utd,Manchester United,985
+top5_merged,Marseille,Olympique Marseille,244
+top5_merged,Metz,FC Metz,347
+top5_merged,Milan,AC Milan,5
+top5_merged,Monaco,AS Monaco,162
+top5_merged,Montpellier,Montpellier HSC,969
+top5_merged,Monza,AC Monza,2919
+top5_merged,Nantes,FC Nantes,995
+top5_merged,Napoli,SSC Napoli,6195
+top5_merged,Newcastle,Newcastle United,762
+top5_merged,Nice,OGC Nice,417
+top5_merged,Nottingham,Nottingham Forest,703
+top5_merged,Osasuna,CA Osasuna,331
+top5_merged,Oviedo,Real Oviedo,2497
+top5_merged,PSG,Paris Saint-Germain,583
+top5_merged,Paris,Paris FC,10004
+top5_merged,Parma,Parma Calcio 1913,130
+top5_merged,Pisa,Pisa Sporting Club,4172
+top5_merged,RB Leipzig,RB Leipzig,23826
+top5_merged,Rayo Vallecano,Rayo Vallecano,367
+top5_merged,Real Betis,Real Betis Balompié,150
+top5_merged,Real Madrid,Real Madrid,418
+top5_merged,Real Sociedad,Real Sociedad,681
+top5_merged,Reims,Stade Reims,1421
+top5_merged,Rennes,Stade Rennais FC,273
+top5_merged,Roma,Associazione Sportiva Roma,12
+top5_merged,Saint-Étienne,AS Saint-Étienne,618
+top5_merged,Sassuolo,US Sassuolo,6574
+top5_merged,Sevilla,Sevilla FC,368
+top5_merged,Southampton,Southampton FC,180
+top5_merged,St Pauli,FC St. Pauli,35
+top5_merged,Strasbourg,RC Strasbourg Alsace,667
+top5_merged,Stuttgart,VfB Stuttgart,79
+top5_merged,Sunderland,Sunderland AFC,289
+top5_merged,Torino,Torino FC,416
+top5_merged,Tottenham,Tottenham Hotspur,148
+top5_merged,Toulouse,FC Toulouse,415
+top5_merged,Udinese,Udinese Calcio,410
+top5_merged,Union Berlin,1.FC Union Berlin,89
+top5_merged,Valencia,Valencia CF,1049
+top5_merged,Valladolid,Real Valladolid CF,366
+top5_merged,Venezia,Venezia FC,607
+top5_merged,Villarreal,Villarreal CF,1050
+top5_merged,Werder Bremen,SV Werder Bremen,86
+top5_merged,West Ham,West Ham United,379
+top5_merged,Wolfsburg,VfL Wolfsburg,82
+top5_merged,Wolves,Wolverhampton Wanderers,543
+top5_merged,Man United,Manchester United,985
+top5_merged,Man Utd,Manchester United,985
+top5_merged,Spurs,Tottenham Hotspur,148
+top5_merged,Tottenham Hotspur,Tottenham Hotspur,148
+top5_merged,Newcastle United,Newcastle United,762
+top5_merged,Wolverhampton,Wolverhampton Wanderers,543
+top5_merged,Wolverhampton Wanderers,Wolverhampton Wanderers,543
+top5_merged,Brighton & Hove Albion,Brighton & Hove Albion,1237
+top5_merged,West Ham United,West Ham United,379
+top5_merged,Nott'm Forest,Nottingham Forest,703
+top5_merged,Nottingham Forest,Nottingham Forest,703
+top5_merged,Paris Saint-Germain,Paris Saint-Germain,583
+top5_merged,M'gladbach,Borussia Mönchengladbach,18
+top5_merged,Borussia M'gladbach,Borussia Mönchengladbach,18
+top5_merged,Borussia Mönchengladbach,Borussia Mönchengladbach,18
+top5_merged,Inter Milan,Inter Milan,46
+top5_merged,Internazionale,Inter Milan,46
+top5_merged,AC Milan,AC Milan,5
+top5_merged,1.FC Köln,1.FC Köln,3
+top5_merged,1. FC Köln,1.FC Köln,3
+top5_merged,FC Köln,1.FC Köln,3
+top5_merged,Koln,1.FC Köln,3
+top5_merged,Athletic Bilbao,Athletic Bilbao,621
+top5_merged,Atlético de Madrid,Atlético de Madrid,13
+top5_merged,Atletico Madrid,Atlético de Madrid,13
+top5_merged,Celta de Vigo,Celta de Vigo,940
+top5_merged,Deportivo Alavés,Deportivo Alavés,1108
+top5_merged,Real Betis Balompié,Real Betis Balompié,150
+top5_merged,Real Valladolid,Real Valladolid CF,366
+top5_merged,Stade Brestois,Stade Brestois 29,3911
+top5_merged,Stade Brestois 29,Stade Brestois 29,3911
+top5_merged,Stade Rennais,Stade Rennais FC,273
+top5_merged,Stade Rennais FC,Stade Rennais FC,273
+top5_merged,Stade de Reims,Stade Reims,1421
+top5_merged,Stade Reims,Stade Reims,1421
+top5_merged,AS Saint-Etienne,AS Saint-Étienne,618
+top5_merged,AS Saint-Étienne,AS Saint-Étienne,618
+top5_merged,Saint-Etienne,AS Saint-Étienne,618
+top5_merged,LOSC Lille,LOSC Lille,1082
+top5_merged,Olympique de Marseille,Olympique Marseille,244
+top5_merged,Olympique Marseille,Olympique Marseille,244
+top5_merged,Olympique Lyonnais,Olympique Lyon,1041
+top5_merged,Olympique Lyon,Olympique Lyon,1041
+top5_merged,Paris FC,Paris FC,10004
+top5_merged,Pisa SC,Pisa Sporting Club,4172
+top5_merged,Pisa Sporting Club,Pisa Sporting Club,4172
+top5_merged,Parma Calcio,Parma Calcio 1913,130
+top5_merged,Parma Calcio 1913,Parma Calcio 1913,130
+top5_merged,Bologna FC,Bologna Football Club 1909,1025
+top5_merged,Bologna FC 1909,Bologna Football Club 1909,1025
+top5_merged,SS Lazio,Società Sportiva Lazio S.p.A.,398
+top5_merged,AS Roma,Associazione Sportiva Roma,12
+transfermarkt,Bologna Football Club 1909,Bologna Football Club 1909,1025
+top5_merged,Bologna Football Club 1909,Bologna Football Club 1909,1025
+transfermarkt,1.FC Köln,1.FC Köln,3
+transfermarkt,AC Milan,AC Milan,5
+transfermarkt,Arsenal FC,Arsenal FC,11
+top5_merged,Arsenal FC,Arsenal FC,11
+transfermarkt,Associazione Sportiva Roma,Associazione Sportiva Roma,12
+top5_merged,Associazione Sportiva Roma,Associazione Sportiva Roma,12
+transfermarkt,Atlético de Madrid,Atlético de Madrid,13
+transfermarkt,Bayer 04 Leverkusen,Bayer 04 Leverkusen,15
+top5_merged,Bayer 04 Leverkusen,Bayer 04 Leverkusen,15
+transfermarkt,Borussia Dortmund,Borussia Dortmund,16
+top5_merged,Borussia Dortmund,Borussia Dortmund,16
+transfermarkt,Olympique Lyon,Olympique Lyon,1041
+transfermarkt,Borussia Mönchengladbach,Borussia Mönchengladbach,18
+transfermarkt,TSG 1899 Hoffenheim,TSG 1899 Hoffenheim,533
+top5_merged,TSG 1899 Hoffenheim,TSG 1899 Hoffenheim,533
+transfermarkt,Como 1907,Como 1907,1047
+top5_merged,Como 1907,Como 1907,1047
+transfermarkt,Eintracht Frankfurt,Eintracht Frankfurt,24
+top5_merged,Eintracht Frankfurt,Eintracht Frankfurt,24
+transfermarkt,Valencia CF,Valencia CF,1049
+top5_merged,Valencia CF,Valencia CF,1049
+transfermarkt,Villarreal CF,Villarreal CF,1050
+top5_merged,Villarreal CF,Villarreal CF,1050
+transfermarkt,Bayern Munich,Bayern Munich,27
+transfermarkt,Everton FC,Everton FC,29
+top5_merged,Everton FC,Everton FC,29
+transfermarkt,Liverpool FC,Liverpool FC,31
+top5_merged,Liverpool FC,Liverpool FC,31
+transfermarkt,Wolverhampton Wanderers,Wolverhampton Wanderers,543
+transfermarkt,Girona FC,Girona FC,12321
+top5_merged,Girona FC,Girona FC,12321
+transfermarkt,FC St. Pauli,FC St. Pauli,35
+top5_merged,FC St. Pauli,FC St. Pauli,35
+transfermarkt,1.FSV Mainz 05,1.FSV Mainz 05,39
+top5_merged,1.FSV Mainz 05,1.FSV Mainz 05,39
+transfermarkt,Hamburger SV,Hamburger SV,41
+transfermarkt,Inter Milan,Inter Milan,46
+transfermarkt,SSC Napoli,SSC Napoli,6195
+top5_merged,SSC Napoli,SSC Napoli,6195
+transfermarkt,LOSC Lille,LOSC Lille,1082
+transfermarkt,SC Freiburg,SC Freiburg,60
+top5_merged,SC Freiburg,SC Freiburg,60
+transfermarkt,Paris Saint-Germain,Paris Saint-Germain,583
+transfermarkt,Pisa Sporting Club,Pisa Sporting Club,4172
+transfermarkt,VfB Stuttgart,VfB Stuttgart,79
+top5_merged,VfB Stuttgart,VfB Stuttgart,79
+transfermarkt,VfL Bochum,VfL Bochum,80
+top5_merged,VfL Bochum,VfL Bochum,80
+transfermarkt,VfL Wolfsburg,VfL Wolfsburg,82
+top5_merged,VfL Wolfsburg,VfL Wolfsburg,82
+transfermarkt,Deportivo Alavés,Deportivo Alavés,1108
+transfermarkt,SV Werder Bremen,SV Werder Bremen,86
+top5_merged,SV Werder Bremen,SV Werder Bremen,86
+transfermarkt,1.FC Union Berlin,1.FC Union Berlin,89
+top5_merged,1.FC Union Berlin,1.FC Union Berlin,89
+transfermarkt,Venezia FC,Venezia FC,607
+top5_merged,Venezia FC,Venezia FC,607
+transfermarkt,AS Saint-Étienne,AS Saint-Étienne,618
+transfermarkt,Burnley FC,Burnley FC,1132
+top5_merged,Burnley FC,Burnley FC,1132
+transfermarkt,Athletic Bilbao,Athletic Bilbao,621
+transfermarkt,Chelsea FC,Chelsea FC,631
+top5_merged,Chelsea FC,Chelsea FC,631
+transfermarkt,Brentford FC,Brentford FC,1148
+top5_merged,Brentford FC,Brentford FC,1148
+transfermarkt,Getafe CF,Getafe CF,3709
+top5_merged,Getafe CF,Getafe CF,3709
+transfermarkt,Parma Calcio 1913,Parma Calcio 1913,130
+transfermarkt,FC Barcelona,FC Barcelona,131
+top5_merged,FC Barcelona,FC Barcelona,131
+transfermarkt,FC Lorient,FC Lorient,1158
+top5_merged,FC Lorient,FC Lorient,1158
+transfermarkt,Tottenham Hotspur,Tottenham Hotspur,148
+transfermarkt,Real Betis Balompié,Real Betis Balompié,150
+transfermarkt,RC Strasbourg Alsace,RC Strasbourg Alsace,667
+top5_merged,RC Strasbourg Alsace,RC Strasbourg Alsace,667
+transfermarkt,AS Monaco,AS Monaco,162
+top5_merged,AS Monaco,AS Monaco,162
+transfermarkt,Ipswich Town,Ipswich Town,677
+transfermarkt,FC Augsburg,FC Augsburg,167
+top5_merged,FC Augsburg,FC Augsburg,167
+transfermarkt,Real Sociedad,Real Sociedad,681
+transfermarkt,Southampton FC,Southampton FC,180
+top5_merged,Southampton FC,Southampton FC,180
+transfermarkt,US Cremonese,US Cremonese,2239
+top5_merged,US Cremonese,US Cremonese,2239
+transfermarkt,Nottingham Forest,Nottingham Forest,703
+transfermarkt,RCD Espanyol Barcelona,RCD Espanyol Barcelona,714
+top5_merged,RCD Espanyol Barcelona,RCD Espanyol Barcelona,714
+transfermarkt,Brighton & Hove Albion,Brighton & Hove Albion,1237
+transfermarkt,CD Leganés,CD Leganés,1244
+top5_merged,CD Leganés,CD Leganés,1244
+transfermarkt,Le Havre AC,Le Havre AC,738
+top5_merged,Le Havre AC,Le Havre AC,738
+transfermarkt,FC Empoli,FC Empoli,749
+top5_merged,FC Empoli,FC Empoli,749
+transfermarkt,RCD Mallorca,RCD Mallorca,237
+top5_merged,RCD Mallorca,RCD Mallorca,237
+transfermarkt,Olympique Marseille,Olympique Marseille,244
+transfermarkt,Newcastle United,Newcastle United,762
+transfermarkt,Genoa CFC,Genoa CFC,252
+top5_merged,Genoa CFC,Genoa CFC,252
+transfermarkt,Holstein Kiel,Holstein Kiel,269
+transfermarkt,Stade Rennais FC,Stade Rennais FC,273
+transfermarkt,RB Leipzig,RB Leipzig,23826
+transfermarkt,Hellas Verona,Hellas Verona,276
+transfermarkt,Paris FC,Paris FC,10004
+transfermarkt,Manchester City,Manchester City,281
+transfermarkt,Atalanta BC,Atalanta BC,800
+top5_merged,Atalanta BC,Atalanta BC,800
+transfermarkt,Sunderland AFC,Sunderland AFC,289
+top5_merged,Sunderland AFC,Sunderland AFC,289
+transfermarkt,AJ Auxerre,AJ Auxerre,290
+top5_merged,AJ Auxerre,AJ Auxerre,290
+transfermarkt,Levante UD,Levante UD,3368
+top5_merged,Levante UD,Levante UD,3368
+transfermarkt,RC Lens,RC Lens,826
+top5_merged,RC Lens,RC Lens,826
+transfermarkt,Stade Brestois 29,Stade Brestois 29,3911
+transfermarkt,CA Osasuna,CA Osasuna,331
+top5_merged,CA Osasuna,CA Osasuna,331
+transfermarkt,FC Metz,FC Metz,347
+top5_merged,FC Metz,FC Metz,347
+transfermarkt,AC Monza,AC Monza,2919
+top5_merged,AC Monza,AC Monza,2919
+transfermarkt,Crystal Palace,Crystal Palace,873
+transfermarkt,Cagliari Calcio,Cagliari Calcio,1390
+top5_merged,Cagliari Calcio,Cagliari Calcio,1390
+transfermarkt,Rayo Vallecano,Rayo Vallecano,367
+transfermarkt,Sevilla FC,Sevilla FC,368
+top5_merged,Sevilla FC,Sevilla FC,368
+transfermarkt,Real Valladolid CF,Real Valladolid CF,366
+top5_merged,Real Valladolid CF,Real Valladolid CF,366
+transfermarkt,West Ham United,West Ham United,379
+transfermarkt,Angers SCO,Angers SCO,1420
+top5_merged,Angers SCO,Angers SCO,1420
+transfermarkt,Stade Reims,Stade Reims,1421
+transfermarkt,Società Sportiva Lazio S.p.A.,Società Sportiva Lazio S.p.A.,398
+top5_merged,Società Sportiva Lazio S.p.A.,Società Sportiva Lazio S.p.A.,398
+transfermarkt,Leeds United,Leeds United,399
+transfermarkt,Aston Villa,Aston Villa,405
+transfermarkt,Udinese Calcio,Udinese Calcio,410
+top5_merged,Udinese Calcio,Udinese Calcio,410
+transfermarkt,FC Toulouse,FC Toulouse,415
+top5_merged,FC Toulouse,FC Toulouse,415
+transfermarkt,Torino FC,Torino FC,416
+top5_merged,Torino FC,Torino FC,416
+transfermarkt,OGC Nice,OGC Nice,417
+top5_merged,OGC Nice,OGC Nice,417
+transfermarkt,Real Madrid,Real Madrid,418
+transfermarkt,Fulham FC,Fulham FC,931
+top5_merged,Fulham FC,Fulham FC,931
+transfermarkt,Celta de Vigo,Celta de Vigo,940
+transfermarkt,ACF Fiorentina,ACF Fiorentina,430
+top5_merged,ACF Fiorentina,ACF Fiorentina,430
+transfermarkt,US Sassuolo,US Sassuolo,6574
+top5_merged,US Sassuolo,US Sassuolo,6574
+transfermarkt,Real Oviedo,Real Oviedo,2497
+top5_merged,Real Oviedo,Real Oviedo,2497
+transfermarkt,Montpellier HSC,Montpellier HSC,969
+top5_merged,Montpellier HSC,Montpellier HSC,969
+transfermarkt,UD Las Palmas,UD Las Palmas,472
+top5_merged,UD Las Palmas,UD Las Palmas,472
+transfermarkt,Manchester United,Manchester United,985
+top5_merged,Manchester United,Manchester United,985
+transfermarkt,AFC Bournemouth,AFC Bournemouth,989
+top5_merged,AFC Bournemouth,AFC Bournemouth,989
+transfermarkt,FC Nantes,FC Nantes,995
+top5_merged,FC Nantes,FC Nantes,995
+transfermarkt,Leicester City,Leicester City,1003
+transfermarkt,US Lecce,US Lecce,1005
+top5_merged,US Lecce,US Lecce,1005
+transfermarkt,1. Fußballclub Heidenheim 1846,1. Fußballclub Heidenheim 1846,2036
+top5_merged,1. Fußballclub Heidenheim 1846,1. Fußballclub Heidenheim 1846,2036
+transfermarkt,Juventus FC,Juventus FC,506
+top5_merged,Juventus FC,Juventus FC,506
+transfermarkt,Elche CF,Elche CF,1531
+top5_merged,Elche CF,Elche CF,1531

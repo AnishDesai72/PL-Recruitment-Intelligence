@@ -1,0 +1,31 @@
+recruitment:
+  weights:
+    performance: 0.25
+    role_fit: 0.20
+    value: 0.20
+    need: 0.15
+    age: 0.10
+    similarity: 0.10
+  renormalize_missing_components: true
+  value_split:
+    undervaluation: 0.5
+    efficiency: 0.5
+  cost_floor_eur: 2000000.0
+  fee_premium: 1.0
+  age:
+    min: 18
+    max: 32
+    decay_years: 4
+  position_match_factor:
+    same_primary: 1.0
+    same_group: 0.5
+  exclude_low_confidence: true
+
+optimization:
+  solver: cp_sat
+  num_workers: 1
+  random_seed: 42
+  time_limit_seconds: 30
+  cost_unit_eur: 100000
+  alternative_plans: 3
+

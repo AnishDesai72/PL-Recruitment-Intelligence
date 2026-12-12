@@ -1,0 +1,238 @@
+# Column mapping from raw player_seasons.csv (m-mahadi) to database schema (db/schema.sql)
+# Source prefixes:
+#   fb_ : FBref basic stats
+#   us_ : Understat xG metrics
+#   ss_ : SofaScore comprehensive match events
+#   fifa_ : EA FC 26 SoFIFA snapshot (forbidden from ML features per Rule 6)
+
+player_season_stats:
+  matches_played:
+    source_column: ss_appearances
+    transform: direct_int
+    null_convention: null_if_missing
+  matches_started:
+    source_column: ss_matchesStarted
+    transform: direct_int
+    null_convention: null_if_missing
+  minutes_played:
+    source_column: ss_minutesPlayed
+    transform: direct_int
+    null_convention: null_if_missing
+  nineties:
+    source_column: nineties
+    transform: round_2
+    null_convention: null_if_missing
+
+  # Attacking output
+  goals:
+    source_column: fb_gls
+    fallback_column: ss_goals
+    transform: direct_int
+    null_convention: zero_fill_allowed
+  assists:
+    source_column: fb_ast
+    fallback_column: ss_assists
+    transform: direct_int
+    null_convention: zero_fill_allowed
+  non_penalty_goals:
+    source_column: us_np_goals
+    transform: direct_int
+    null_convention: zero_fill_allowed
+  penalty_goals:
+    source_column: ss_penaltyGoals
+    transform: direct_int
+    null_convention: zero_fill_allowed
+  xg:
+    source_column: us_xg
+    fallback_column: ss_expectedGoals
+    transform: round_3
+    null_convention: null_if_missing
+  npxg:
+    source_column: us_np_xg
+    transform: round_3
+    null_convention: null_if_missing
+  xa:
+    source_column: us_xa
+    fallback_column: ss_expectedAssists
+    transform: round_3
+    null_convention: null_if_missing
+  xg_chain:
+    source_column: us_xg_chain
+    transform: round_3
+    null_convention: null_if_missing
+  xg_buildup:
+    source_column: us_xg_buildup
+    transform: round_3
+    null_convention: null_if_missing
+  shots_total:
+    source_column: fb_sh
+    fallback_column: us_shots
+    transform: direct_int
+    null_convention: null_if_missing
+  shots_on_target:
+    source_column: fb_sot
+    fallback_column: ss_shotsOnTarget
+    transform: direct_int
+    null_convention: null_if_missing
+
+  # Passing / creation
+  key_passes:
+    source_column: us_key_passes
+    fallback_column: ss_keyPasses
+    transform: direct_int
+    null_convention: null_if_missing
+  passes_completed:
+    source_column: ss_accuratePasses
+    transform: direct_int
+    null_convention: null_if_missing
+  passes_attempted:
+    source_column: ss_totalPasses
+    transform: direct_int
+    null_convention: null_if_missing
+  passes_final_third:
+    source_column: ss_accurateFinalThirdPasses
+    transform: direct_int
+    null_convention: null_if_missing
+  crosses_attempted:
+    source_column: ss_totalCross
+    transform: direct_int
+    null_convention: null_if_missing
+  crosses_completed:
+    source_column: ss_accurateCrosses
+    transform: direct_int
+    null_convention: null_if_missing
+  progressive_passes:
+    source_column: null  # Opta fb_prgp not present; proxy: ss_accurateFinalThirdPasses
+    transform: unmapped
+    null_convention: always_null
+  progressive_carries:
+    source_column: null  # Opta fb_prgc not present; proxy: ss_successfulDribbles
+    transform: unmapped
+    null_convention: always_null
+
+  # Carrying / dribbling
+  dribbles_attempted:
+    source_column: ss_totalContest
+    transform: direct_int
+    null_convention: null_if_missing
+  dribbles_completed:
+    source_column: ss_successfulDribbles
+    transform: direct_int
+    null_convention: null_if_missing
+  dispossessed:
+    source_column: ss_dispossessed
+    transform: direct_int
+    null_convention: null_if_missing
+
+  # Defending
+  tackles:
+    source_column: ss_tackles
+    transform: direct_int
+    null_convention: null_if_missing
+  tackles_won:
+    source_column: ss_tacklesWon
+    transform: direct_int
+    null_convention: null_if_missing
+  interceptions:
+    source_column: ss_interceptions
+    transform: direct_int
+    null_convention: null_if_missing
+  clearances:
+    source_column: ss_clearances
+    transform: direct_int
+    null_convention: null_if_missing
+  blocks:
+    source_column: ss_blockedShots
+    fallback_column: ss_outfielderBlocks
+    transform: direct_int
+    null_convention: null_if_missing
+  aerial_duels_won:
+    source_column: ss_aerialDuelsWon
+    transform: direct_int
+    null_convention: null_if_missing
+  aerial_duels_total:
+    source_column: [ss_aerialDuelsWon, ss_aerialLost]
+    transform: sum_columns
+    null_convention: null_if_missing
+  ball_recoveries:
+    source_column: ss_ballRecovery
+    transform: direct_int
+    null_convention: null_if_missing
+  errors_leading_to_shot:
+    source_column: ss_errorLeadToShot
+    transform: direct_int
+    null_convention: null_if_missing
+
+  # Discipline
+  fouls_committed:
+    source_column: ss_fouls
+    transform: direct_int
+    null_convention: zero_fill_allowed
+  fouls_won:
+    source_column: ss_wasFouled
+    transform: direct_int
+    null_convention: zero_fill_allowed
+  yellow_cards:
+    source_column: fb_crdy
+    fallback_column: ss_yellowCards
+    transform: direct_int
+    null_convention: zero_fill_allowed
+  red_cards:
+    source_column: fb_crdr
+    fallback_column: ss_redCards
+    transform: direct_int
+    null_convention: zero_fill_allowed
+
+  # Touches
+  touches:
+    source_column: ss_touches
+    transform: direct_int
+    null_convention: null_if_missing
+  touches_att_third:
+    source_column: null  # Opta-only
+    transform: unmapped
+    null_convention: always_null
+  touches_def_third:
+    source_column: null  # Opta-only
+    transform: unmapped
+    null_convention: always_null
+  touches_box:
+    source_column: null  # Opta-only
+    transform: unmapped
+    null_convention: always_null
+
+player_season_gk_stats:
+  matches_played:
+    source_column: ss_appearances
+    transform: direct_int
+  minutes_played:
+    source_column: ss_minutesPlayed
+    transform: direct_int
+  goals_conceded:
+    source_column: ss_goalsConceded
+    transform: direct_int
+  saves:
+    source_column: ss_saves
+    transform: direct_int
+  save_pct:
+    source_column: [ss_saves, ss_goalsConceded]
+    transform: save_percentage  # saves / (saves + goals_conceded) * 100
+  clean_sheets:
+    source_column: ss_cleanSheet
+    transform: direct_int
+  psxg:
+    source_column: null  # Opta-only
+    transform: unmapped
+  psxg_minus_ga:
+    source_column: ss_goalsPrevented
+    transform: round_3
+  gk_pass_completion_pct:
+    source_column: ss_accuratePassesPercentage
+    transform: round_2
+  gk_long_pass_pct:
+    source_column: ss_accurateLongBallsPercentage
+    transform: round_2
+  sweeper_actions_per90:
+    source_column: ss_successfulRunsOut
+    transform: per_90
+

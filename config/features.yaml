@@ -1,0 +1,68 @@
+features:
+  ST:
+    npxg: {weight: 0.125, higher_is_better: true, at_risk: false}
+    non_penalty_goals: {weight: 0.125, higher_is_better: true, at_risk: false}
+    xa: {weight: 0.125, higher_is_better: true, at_risk: false}
+    shots_total: {weight: 0.125, higher_is_better: true, at_risk: false}
+    shots_on_target: {weight: 0.125, higher_is_better: true, at_risk: false}
+    key_passes: {weight: 0.125, higher_is_better: true, at_risk: false}
+    aerial_duels_won: {weight: 0.125, higher_is_better: true, at_risk: false}
+    dribbles_completed: {weight: 0.125, higher_is_better: true, at_risk: false}
+
+  W:
+    npxg: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    xa: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    key_passes: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    dribbles_completed: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    crosses_completed: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    xg_chain: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    dispossessed: {weight: 0.142858, higher_is_better: false, at_risk: false}
+
+  AM:
+    xa: {weight: 0.166666, higher_is_better: true, at_risk: false}
+    key_passes: {weight: 0.166666, higher_is_better: true, at_risk: false}
+    npxg: {weight: 0.166667, higher_is_better: true, at_risk: false}
+    xg_chain: {weight: 0.166667, higher_is_better: true, at_risk: false}
+    xg_buildup: {weight: 0.166667, higher_is_better: true, at_risk: false}
+    dribbles_completed: {weight: 0.166667, higher_is_better: true, at_risk: false}
+
+  CM:
+    pass_completion_pct: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    xg_buildup: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    key_passes: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    tackles_won: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    interceptions: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    ball_recoveries: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    dribbles_completed: {weight: 0.142858, higher_is_better: true, at_risk: false}
+
+  DM:
+    tackles_won: {weight: 0.166666, higher_is_better: true, at_risk: false}
+    interceptions: {weight: 0.166666, higher_is_better: true, at_risk: false}
+    ball_recoveries: {weight: 0.166667, higher_is_better: true, at_risk: false}
+    pass_completion_pct: {weight: 0.166667, higher_is_better: true, at_risk: false}
+    xg_buildup: {weight: 0.166667, higher_is_better: true, at_risk: false}
+    aerial_duels_won: {weight: 0.166667, higher_is_better: true, at_risk: false}
+
+  CB:
+    aerial_duels_won: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    aerial_win_pct: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    interceptions: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    clearances: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    blocks: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    tackles_won: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    pass_completion_pct: {weight: 0.142858, higher_is_better: true, at_risk: false}
+
+  FB:
+    crosses_completed: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    key_passes: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    xa: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    dribbles_completed: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    tackles_won: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    interceptions: {weight: 0.142857, higher_is_better: true, at_risk: false}
+    xg_buildup: {weight: 0.142858, higher_is_better: true, at_risk: false}
+
+  GK:
+    save_pct: {weight: 0.333333, higher_is_better: true, at_risk: false}
+    goals_conceded: {weight: 0.333333, higher_is_better: false, at_risk: false}
+    clean_sheets: {weight: 0.333334, higher_is_better: true, at_risk: false}
+

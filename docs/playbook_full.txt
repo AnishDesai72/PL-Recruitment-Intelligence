@@ -1,0 +1,141 @@
+Coding-Agent Prompt Playbook — PL Recruitment Intelligence
+Oct 8, 2026 · @Anish
+How to run this playbook
+Run one prompt per fresh session, in order, and treat each prompt's checks as a gate: paste the next prompt only when the last report is clean. Everything the agent needs sits in the repo (CLAUDE.md, PROJECT_CONTEXT.md, db/schema.sql, docs/PROGRESS.md), so each prompt stays short and only names the sections it needs.
+Why it is built this way
+Standing rules live in CLAUDE.md, which the agent loads on its own, so no prompt repeats them.
+State lives in docs/PROGRESS.md, so a new session resumes without re-reading the ~900-line context.
+Each prompt names its sections ("read §7.3 and §7.5"), so the agent reads those and not the whole file.
+Gates are commands (make check, validation scripts), not the agent's opinion of its own work.
+The loop
+Open a fresh session in the repo root and paste the prompt.
+Prompts marked PLAN FIRST stop after a plan. Read it, fix anything wrong, reply "approved". The others run straight through.
+The agent ends with the standard report (below). Read it, then run the "Check yourself" items under the prompt.
+Clean: commit (git commit -am "P1.5 identity matching") and move on. Not clean: use a recovery prompt from the utility section.
+At gates marked ★, also run the independent review (U1) in a separate fresh session.
+Standard report. CLAUDE.md makes the agent end every prompt with it:
+Built: files created or changed.
+Gate checks: each command and its result.
+Numbers: whatever the prompt asked it to measure.
+Contradictions: anything where the data or code disagrees with PROJECT_CONTEXT.md.
+Decisions made: also appended to docs/decisions.md.
+Open items for you.
+Speed and cost. After Prompt 7, Prompts 8, 9 and 10a touch separate modules and can run in parallel git worktrees; merge them in that order. Use your strongest model for the audit, matching, valuation and optimization prompts. A faster one is fine for scaffolding, dashboard pages and docs. To get a second opinion on any report, paste it back to me with the prompt number.
+Step 0: Repo setup and CLAUDE.md
+Do this by hand before Prompt 1; it takes ten minutes and the agent handles everything after it.
+Run git init premier-league-recruitment-intelligence and open the folder in your coding agent.
+Copy PROJECT_CONTEXT.md (v2.2) to the repo root and schema.sql to db/schema.sql.
+Create CLAUDE.md in the root with the block below. If your agent reads AGENTS.md instead, use that name.
+Create docs/PROGRESS.md with the template below.
+Check that Docker (docker compose version), Python 3.11+ and git are installed.
+CLAUDE.md
+# Premier League Recruitment Intelligence Platform
+
+Sources of truth: PROJECT_CONTEXT.md (v2.2) and db/schema.sql. Current state: docs/PROGRESS.md.
+Read PROJECT_CONTEXT.md sections 2, 3 and 20 at the start of every session. Read other sections only when a prompt names them.
+
+## Hard rules
+1. No LLM, chatbot, generative AI or natural-language interface anywhere, including explanations of scores.
+2. Never fabricate football data. NULL means "not observed". The database never stores imputed values (D12). Percentages are recomputed from counts.
+3. SQL lives only in src/db/. Streamlit pages contain no SQL and no training. Training and inference are separate entry points.
+4. Every threshold, weight, date and feature list lives in config/*.yaml, validated by Pydantic. No magic numbers in code.
+5. Season scope (D2/D3): the product season is 2024-25 (stats and squads). 2025-26 is loaded for validation only and is never shown in the UI.
+6. Valuation features must never include club identity, any Transfermarkt value, contract expiry, transfer fees, any fifa_* or sofifa_* column, or any 2025-26-only column (section 10.4).
+7. Release 1 first. Do not start Release 2 work until the MVP gate in section 17.1 passes.
+8. Do not redesign the schema. Change it through numbered migrations in db/migrations/, each with an entry in docs/decisions.md. (v1.1 has never run: defects found while applying it in P1.1 may edit db/schema.sql directly, logged.)
+9. If the data or the code contradicts PROJECT_CONTEXT.md (every [VERIFY] item is a hypothesis), stop work on that module, report it and propose an amendment. Never work around it silently.
+10. Never scrape a website. data/raw/ is git-ignored. Tests use tiny synthetic fixtures in tests/fixtures/ and never touch the network or the real datasets.
+11. Every non-trivial scoring or transformation function gets a unit test. `make check` (ruff, black --check, pytest) must pass before you report done.
+12. Label every output as Observed, Derived, Model or Optimization, and follow the wording rules in section 19.
+
+## Working agreement
+- Before coding, restate the task in at most five bullets and list the files you will create or change. If the prompt says PLAN FIRST, stop there and wait for approval.
+- Prefer extending existing code to rewriting it. Modular monolith; no microservices.
+- Do not run git commit or git push unless the prompt says so.
+- At the end, update docs/PROGRESS.md, append any non-obvious decision to docs/decisions.md, and finish with this report:
+  1. Built (files created or changed)
+  2. Gate checks (each command and its result)
+  3. Numbers the prompt asked for
+  4. Contradictions with PROJECT_CONTEXT.md, or surprises
+  5. Decisions I made
+  6. Open items for the owner
+Rule 6 goes one step beyond PROJECT_CONTEXT.md §10.4, which names only sofifa_overall and sofifa_potential. The dataset also ships a EUR value, wage, release clause and about 40 EA attribute ratings. They are a current-season snapshot of EA's own valuation model, so they would leak the target and the future into 2024-25 rows. Say the word and I'll update the context doc to match.
+docs/PROGRESS.md
+# Progress
+
+Last updated: (date) | Current prompt: (number)
+
+## Phase status
+- [ ] P0 Repo bootstrap
+- [ ] P1 Data foundation (G1 gate)
+- [ ] P2 Analytics foundation
+- [ ] P3 Player intelligence
+- [ ] P4 Valuation
+- [ ] P5 Recruitment scoring
+- [ ] P6-P7 Dashboard and MVP release (section 17.1 gate)
+- [ ] Release 2 (section 17.2 gate)
+
+## Numbers to carry forward
+(match rates, review-queue size per league, feature coverage, model metrics: the agent fills these in)
+
+## Open items for the owner
+
+## Next step
+The sequence at a glance
+22 prompts take you from an empty repo to the Release 2 gate, and the first 13 deliver the MVP. ★ marks a gate that also gets the independent review (U1). Size is relative effort for the agent and for your review.
+Phase 1: Data foundation
+Phase 1 carries most of the project's risk, so it gets six prompts and two points where you step in: after the audit (Prompt 2) and after the identity matching (Prompt 5). Nothing from Phase 2 onward starts until the G1 gate in Prompt 6 passes.
+Prompt 1: Bootstrap the repo and apply the schema
+Run · P0 and P1.1 · the agent reads §2, §5, §6, §12, §13 and Appendix A
+Task: bootstrap the repository and prove the database schema runs. Read PROJECT_CONTEXT.md sections 2, 5, 6, 12, 13 and Appendix A, and db/schema.sql. This is P0 plus P1.1.
+
+Part A: scaffold (no business logic yet)
+1. Create the directory tree from section 12 exactly, with empty packages (__init__.py) and .gitkeep files.
+2. pyproject.toml (Python 3.11) with pinned versions for pandas, numpy, pyarrow, scikit-learn, xgboost, sqlalchemy, psycopg[binary], pydantic, pyyaml, rapidfuzz, unidecode, plotly, streamlit, pytest, ruff and black. Leave ortools out until Release 2.
+3. docker-compose.yml with postgres:16, a named volume and a healthcheck. .env.example with the connection variables. .gitignore covering data/raw, data/interim, data/processed, model artifacts and .env.
+4. Makefile targets: up, down, db, test, lint, check (ruff + black --check + pytest) and app. Add stubs for any others you will need later.
+5. .github/workflows/ci.yml running ruff, black --check and pytest, with a Postgres service container.
+6. One YAML file per config file named in the comments of Appendix A (settings, matching, squad, valuation, recruitment), with Appendix A's values. src/config/settings.py: Pydantic models that load and validate them (weights sum to 1.0, positions canonical, seeds present). Tests: a valid config loads; breaking a weight makes loading fail.
+7. src/db/connection.py: an engine factory that sets search_path to recruitment, public on every connection (section 5).
+8. Create docs/decisions.md (a log with a header). CLAUDE.md and docs/PROGRESS.md already exist; do not overwrite them.
+
+Part B: schema
+1. scripts/bootstrap_db.py creates the objects from db/schema.sql, with a --reset flag that drops and recreates the recruitment schema.
+2. tests/test_schema.py, run against a throwaway Postgres. Assert: every table and view listed in section 6 exists; a row in player_valuations_model, player_clusters, player_similarity or recruitment_scores whose model_version is missing from model_runs is rejected; value_delta_eur and value_delta_pct compute correctly; unique constraints reject duplicates; non-canonical positions are rejected; v_undervalued_players returns rows only for the active model run.
+3. Overflow probe: insert a valuation with reference value 25,000 and model value 3,000,000. value_delta_pct would be 11,900, which NUMERIC(6,2) cannot hold. If it errors, widen the column to NUMERIC(10,2) in db/schema.sql (v1.1 has never run, so editing it is allowed) and log it in docs/decisions.md.
+4. For any other DDL error, make the smallest fix and log each one in docs/decisions.md with the error text.
+
+Done when: docker compose up -d is healthy, make check passes on a clean checkout, and test_schema passes locally. Read your ci.yml back and confirm it would run the same commands. In the report's Numbers section, list every schema change you made.
+Check yourself
+make check passes on a fresh clone.
+docs/decisions.md lists only small schema fixes (the value_delta_pct widening is the likely one). Anything larger deserves a look before you continue.
+Breaking a weight in a config file makes make test fail.
+Prompt 2: Download the data and audit it
+Run · P1.2 · reads §4, §7.6, §8.3, §9.4, §18 and §21.1
+This is the most important prompt in the plan: every later prompt depends on what the audit finds. The hypotheses in it come from the two repositories as they stood on 2026-10-07.
+Task: download both datasets and audit them against PROJECT_CONTEXT.md. Do not load anything into Postgres and do not clean or modify the data. Read sections 4, 7.6, 8.3, 9.4, 18 (P1.2) and 21.1. Goal: resolve every [VERIFY] item with evidence.
+
+Hypotheses seen on 2026-10-07. Verify each one; do not trust them.
+- m-mahadi/top5-football-dataset: data/master/player_seasons.csv (the README says 5,693 rows x 220 columns, the repo description says 233: find out which), data/master/player_seasons_adj.csv (286 columns, adds possession-adjusted volumes), players.json (ignore). Column prefixes fb_, us_, ss_, fifa_ and *_p90. Identity columns seem to include player, team, season_label, nineties, age and pos. No Transfermarkt IDs and no date of birth are documented. The fifa_* columns are a SoFIFA snapshot from EA FC 26. ss_topSpeed, ss_kilometersCovered and ss_numberOfSprints are said to exist for 2025-26 only. The README says 4-6% of rows lack one source because of name matching.
+- dcaribou/transfermarkt-datasets (Kaggle mirror: davidcariboo/player-scores): updates are paused and the data is current to 2026-07-06. player_valuations seems to end 2026-06-12 and appearances 2026-06-28. Licence CC0-1.0. Take download links from the repo README (a DuckDB file and per-table csv.gz) and prefer the maintainer's files to the Kaggle mirror. transfers has no loan flag; transfer_fee is NULL when unknown and 0 for free transfers. clubs.total_market_value is documented as millions of pounds: do not use it.
+
+Do this:
+1. scripts/download_data.py downloads into data/raw/ and writes data/raw/MANIFEST.json with source URL, date and SHA-256 per file. Never commit raw data.
+2. Write docs/data_audit.md. Open with a table: [VERIFY] item, verdict (confirmed, contradicted or unknown), consequence for the plan. Then answer every question listed under P1.2 in section 18 with numbers, plus:
+   a. Is (player, season_label) unique in player_seasons.csv? How many players have more than one club row in a season?
+   b. For each at-risk column (section 4.3): null rate by season and league for outfield players with 450+ minutes. Is 2024-25 materially better than 2025-26?
+   c. Partial-season coverage (section 4.5): compare the league-wide mean per-90 of each at-risk column between the two seasons. A drop of roughly 40-60% suggests the column covers only part of 2025-26. Report the table.
+   d. Which columns are usable consistently in both seasons (candidates for valuation features)?
+   e. Transfermarkt: which competition IDs are the five leagues; whether any second tier is present; for each PL club, how many players can be reconstructed for 2024-25 from appearances.player_club_id in domestic league games; the share of 450+ minute player-seasons with a valuation within 270 days of 2025-06-01 and of 2026-06-01.
+   f. Position vocabularies in both sources and a proposed mapping to GK, CB, FB, DM, CM, AM, W, ST. Save it as config/positions.yaml.
+   g. A column map from source column to schema column (db/schema.sql) with transform and null convention. Save it as config/source_columns.yaml. List unmapped source columns and schema columns with no source.
+   h. 30 hard-to-match names from m-mahadi (diacritics, hyphens, initials, single names, East Asian order) with their closest Transfermarkt candidate.
+3. End with a Plan impact section: anything that forces a change to PROJECT_CONTEXT.md, written as a proposed amendment.
+
+Stop after the report. Do not start ingestion.
+Check yourself, then decide
+Read the verdict table at the top of docs/data_audit.md. Every "contradicted" row needs your call before Prompt 3.
+Does 2024-25 have clearly better coverage of the at-risk columns than 2025-26? That decides how many progression and touch features survive.
+If fewer than about 85% of 450-minute players have a valuation within 270 days of 2025-06-01, decide whether to widen max_valuation_staleness_days.
+A PL club with fewer than about 20 reconstructed players for 2024-25 means the staging logic needs a fix.
+Note the licence findings; they feed the README and Prompt 17.

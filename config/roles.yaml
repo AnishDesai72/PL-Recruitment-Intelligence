@@ -1,0 +1,110 @@
+roles:
+  inside_forward:
+    label: "Inside Forward"
+    positions: ["W", "ST"]
+    description: "Cuts inside into central scoring zones; prioritizes non-penalty shot threat and box carries."
+    weights:
+      npxg: {weight: 0.30, higher_is_better: true}
+      non_penalty_goals: {weight: 0.25, higher_is_better: true}
+      shots_total: {weight: 0.15, higher_is_better: true}
+      dribbles_completed: {weight: 0.15, higher_is_better: true}
+      xg_chain: {weight: 0.15, higher_is_better: true}
+
+  inverted_winger:
+    label: "Inverted Winger"
+    positions: ["W", "AM"]
+    description: "Dual threat wide playmaker balancing final-third creation and 1v1 ball progression."
+    weights:
+      xa: {weight: 0.25, higher_is_better: true}
+      key_passes: {weight: 0.20, higher_is_better: true}
+      npxg: {weight: 0.20, higher_is_better: true}
+      dribbles_completed: {weight: 0.20, higher_is_better: true}
+      xg_chain: {weight: 0.15, higher_is_better: true}
+
+  traditional_winger:
+    label: "Traditional Winger"
+    positions: ["W", "FB"]
+    description: "Holds width to beat full-backs on the outside and deliver high-volume crosses."
+    weights:
+      crosses_completed: {weight: 0.30, higher_is_better: true}
+      key_passes: {weight: 0.25, higher_is_better: true}
+      dribbles_completed: {weight: 0.25, higher_is_better: true}
+      xa: {weight: 0.20, higher_is_better: true}
+
+  target_forward:
+    label: "Target Forward"
+    positions: ["ST"]
+    description: "Focal point striker winning aerial duels, holding play, and converting inside-box chances."
+    weights:
+      aerial_duels_won: {weight: 0.30, higher_is_better: true}
+      aerial_win_pct: {weight: 0.20, higher_is_better: true}
+      non_penalty_goals: {weight: 0.20, higher_is_better: true}
+      npxg: {weight: 0.15, higher_is_better: true}
+      key_passes: {weight: 0.15, higher_is_better: true}
+
+  pressing_forward:
+    label: "Pressing Forward"
+    positions: ["ST"]
+    description: "High-intensity off-ball presser; automatically disabled when pressure event counts lack coverage."
+    weights:
+      pressures: {weight: 0.30, higher_is_better: true}
+      tackles_won: {weight: 0.25, higher_is_better: true}
+      ball_recoveries: {weight: 0.25, higher_is_better: true}
+      npxg: {weight: 0.20, higher_is_better: true}
+
+  deep_lying_playmaker:
+    label: "Deep-Lying Playmaker"
+    positions: ["DM", "CM"]
+    description: "Dictates tempo from deep midfield with high retention, build-up involvement, and screening."
+    weights:
+      xg_buildup: {weight: 0.30, higher_is_better: true}
+      pass_completion_pct: {weight: 0.25, higher_is_better: true}
+      key_passes: {weight: 0.15, higher_is_better: true}
+      ball_recoveries: {weight: 0.15, higher_is_better: true}
+      interceptions: {weight: 0.15, higher_is_better: true}
+
+  ball_winning_midfielder:
+    label: "Ball-Winning Midfielder"
+    positions: ["DM", "CM"]
+    description: "Disrupts opposition transitions via tackles, interceptions, recoveries, and aerial duels."
+    weights:
+      tackles_won: {weight: 0.30, higher_is_better: true}
+      interceptions: {weight: 0.25, higher_is_better: true}
+      ball_recoveries: {weight: 0.25, higher_is_better: true}
+      aerial_duels_won: {weight: 0.10, higher_is_better: true}
+      pass_completion_pct: {weight: 0.10, higher_is_better: true}
+
+  box_to_box_midfielder:
+    label: "Box-to-Box Midfielder"
+    positions: ["CM"]
+    description: "Balanced engine contributing across defensive ball-winning, ball progression, and chance creation."
+    weights:
+      xg_buildup: {weight: 0.20, higher_is_better: true}
+      tackles_won: {weight: 0.20, higher_is_better: true}
+      key_passes: {weight: 0.15, higher_is_better: true}
+      interceptions: {weight: 0.15, higher_is_better: true}
+      ball_recoveries: {weight: 0.15, higher_is_better: true}
+      dribbles_completed: {weight: 0.15, higher_is_better: true}
+
+  ball_playing_centre_back:
+    label: "Ball-Playing Centre-Back"
+    positions: ["CB"]
+    description: "Combines defensive reading and aerial solidity with composed distribution and build-up play."
+    weights:
+      pass_completion_pct: {weight: 0.30, higher_is_better: true}
+      tackles_won: {weight: 0.20, higher_is_better: true}
+      interceptions: {weight: 0.20, higher_is_better: true}
+      xg_buildup: {weight: 0.15, higher_is_better: true}
+      aerial_win_pct: {weight: 0.15, higher_is_better: true}
+
+  attacking_full_back:
+    label: "Attacking Full-Back"
+    positions: ["FB"]
+    description: "Overlaps dynamically to create from wide zones while defending 1v1 transitions."
+    weights:
+      crosses_completed: {weight: 0.25, higher_is_better: true}
+      key_passes: {weight: 0.20, higher_is_better: true}
+      xa: {weight: 0.20, higher_is_better: true}
+      dribbles_completed: {weight: 0.15, higher_is_better: true}
+      tackles_won: {weight: 0.10, higher_is_better: true}
+      interceptions: {weight: 0.10, higher_is_better: true}

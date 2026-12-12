@@ -1,0 +1,41 @@
+valuation:
+  target_transform: log1p
+  snapshot_dates:
+    "2024-25": "2025-06-01"
+    "2025-26": "2026-06-01"
+  max_valuation_staleness_days: 270
+  max_cost_value_staleness_days: 365
+  candidate_models:
+    - ridge
+    - random_forest
+    - gradient_boosting
+    - xgboost
+  context_only_baseline: true
+  oof:
+    n_splits: 5
+    group_by: player_id
+    train_seasons:
+      - "2024-25"
+  undervalued:
+    min_pct: 25.0
+    min_eur: 2000000.0
+  forbidden_features:
+    - club_id
+    - contract_expiry_date
+    - market_value_eur
+    - highest_market_value_eur
+    - sofifa_overall
+    - sofifa_potential
+    - wage_eur_per_year
+    - release_clause_eur
+    - transfer_fee_eur
+    - market_value_at_transfer_eur
+
+similarity:
+  top_n_stored: 25
+  default_scope: same_primary_position
+
+clustering:
+  candidate_k: [3, 4, 5, 6, 7, 8]
+  n_init: 20
+

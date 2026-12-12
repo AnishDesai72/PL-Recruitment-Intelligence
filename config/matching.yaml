@@ -1,0 +1,26 @@
+matching:
+  auto_accept_threshold: 0.85
+  scores:
+    A: 0.99
+    B: 0.92
+    C: 0.90
+    D: 0.88
+    E: 0.70
+  fuzzy_name_min_similarity: 0.90
+  age_tolerance_years: 1
+  appearances_check:
+    minutes_rel_tol: 0.10
+    minutes_abs_tol: 90
+    goals_abs_tol: 1
+  zero_fill_allowlist: []
+
+confidence:
+  high:
+    min_minutes: 1350
+    min_completeness: 0.85
+    min_mapping_confidence: 0.95
+    alt_mapping_confidence_with_appearances_check: 0.90
+  medium:
+    min_minutes: 450
+    min_completeness: 0.60
+
